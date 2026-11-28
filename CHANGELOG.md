@@ -4,6 +4,26 @@
 
 Only changes that are visible to you are listed here.
 
+## v0.8.0
+
+**See the topics that keep coming up with each person.** The person card now has a "Recurring topics" section, right below the mood trend. It lists the words that come up most in your 1-on-1s with that person, with the number of sessions each one appears in. It looks at your notes, topics, and tags, and gives more weight to words that come up with this person more than with others, and to recent sessions over older ones.
+
+- It appears once you have recorded three sessions with that person.
+- Click a topic to show only the sessions that mention it. A bar above the timeline shows how many match; click "Clear" there to see all sessions again.
+- Everything is worked out on your computer. Nothing is sent anywhere.
+
+**Security updates.** The editor and the app's foundation (Electron) have been updated to versions with security fixes, including a fix to how the editor handles pasted content.
+
+Everything you have recorded carries over untouched.
+
+Known limitations
+
+- **macOS 13 Ventura or later is required** (as of v0.6.0).
+- **The Windows version is not code-signed yet**, so Windows shows a warning the first time you open it. See [INSTALL.md](./INSTALL.md).
+- macOS support is Apple Silicon (M1 and later) only.
+- **AI access has not yet been verified on a real Windows machine.** If it does not work for you, please let us know in [Issues](../../issues).
+- In English, recurring topics are counted word by word, so a phrase such as "design reviews" shows up as "design" and "reviews".
+
 ## v0.7.0
 
 **You can now choose how headings look in your notes.** In Settings → General, "Note style" offers two choices, with a preview right below it:

@@ -7,11 +7,11 @@ Electron に含まれる Chromium 由来のライセンス表示は分量が大�
 アプリケーションの resources フォルダ内の `LICENSES.chromium.html` として同梱しています
 （macOS: `rapore.app/Contents/Resources/`、Windows: インストール先の `resources\`）。
 
-> このファイルは `npm run licenses` で自動生成されます。手で編集しないこと。
+<!-- このファイルは `npm run licenses` で自動生成されます。手で編集しないこと。（開発者向けの注意なので、GitHub や LP の表示には出さない） -->
 
 ---
 
-## @alloc/quick-lru 5.2.0
+## @alloc/quick-lru 5.3.0
 
 - License: MIT
 ```
@@ -28,7 +28,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-## @babel/helper-string-parser 7.29.7
+## @babel/helper-string-parser 7.29.15
 
 - License: MIT
 - Homepage: https://babel.dev/docs/en/next/babel-helper-string-parser
@@ -89,7 +89,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## @babel/parser 7.29.7
+## @babel/parser 7.29.15
 
 - License: MIT
 - Homepage: https://babel.dev/docs/en/next/babel-parser
@@ -117,7 +117,7 @@ THE SOFTWARE.
 
 ---
 
-## @babel/types 7.29.7
+## @babel/types 7.29.15
 
 - License: MIT
 - Homepage: https://babel.dev/docs/en/next/babel-types
@@ -148,7 +148,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## @codemirror/autocomplete 6.20.3
+## @codemirror/autocomplete 6.20.4
 
 - License: MIT
 ```
@@ -177,7 +177,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/commands 6.10.3
+## @codemirror/commands 6.11.2
 
 - License: MIT
 ```
@@ -322,7 +322,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/lang-html 6.4.11
+## @codemirror/lang-html 6.4.12
 
 - License: MIT
 ```
@@ -496,7 +496,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/lang-liquid 6.3.2
+## @codemirror/lang-liquid 6.3.4
 
 - License: MIT
 ```
@@ -525,7 +525,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/lang-markdown 6.5.0
+## @codemirror/lang-markdown 6.5.2
 
 - License: MIT
 ```
@@ -815,7 +815,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/language 6.12.3
+## @codemirror/language 6.13.1
 
 - License: MIT
 ```
@@ -873,7 +873,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/legacy-modes 6.5.3
+## @codemirror/legacy-modes 6.5.5
 
 - License: MIT
 ```
@@ -902,7 +902,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/lint 6.9.6
+## @codemirror/lint 6.9.8
 
 - License: MIT
 ```
@@ -931,7 +931,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/search 6.7.0
+## @codemirror/search 6.7.3
 
 - License: MIT
 ```
@@ -960,7 +960,36 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/state 6.6.0
+## @codemirror/state 6.7.6
+
+- License: MIT
+```
+MIT License
+
+Copyright (C) 2018-2021 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+---
+
+## @codemirror/streamparser 6.0.0
 
 - License: MIT
 ```
@@ -1018,7 +1047,7 @@ THE SOFTWARE.
 
 ---
 
-## @codemirror/view 6.43.0
+## @codemirror/view 6.44.2
 
 - License: MIT
 ```
@@ -1047,7 +1076,7 @@ THE SOFTWARE.
 
 ---
 
-## @electron-internal/extract-zip 1.0.6
+## @electron-internal/extract-zip 1.0.10
 
 - License: MIT
 ```
@@ -1105,7 +1134,7 @@ SOFTWARE.
 
 ---
 
-## @floating-ui/core 1.7.5
+## @floating-ui/core 1.8.0
 
 - License: MIT
 - Homepage: https://floating-ui.com
@@ -1134,7 +1163,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## @floating-ui/dom 1.7.6
+## @floating-ui/dom 1.8.0
 
 - License: MIT
 - Homepage: https://floating-ui.com
@@ -1163,7 +1192,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## @floating-ui/utils 0.2.11
+## @floating-ui/utils 0.2.12
 
 - License: MIT
 - Homepage: https://floating-ui.com
@@ -1220,7 +1249,7 @@ SOFTWARE.
 
 ---
 
-## @jridgewell/resolve-uri 3.1.2
+## @jridgewell/resolve-uri 3.1.3
 
 - License: MIT
 ```
@@ -1247,7 +1276,7 @@ SOFTWARE.
 
 ---
 
-## @jridgewell/sourcemap-codec 1.5.5
+## @jridgewell/sourcemap-codec 1.6.0
 
 - License: MIT
 - Homepage: https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec
@@ -1303,7 +1332,7 @@ SOFTWARE.
 
 ---
 
-## @lezer/common 1.5.2
+## @lezer/common 1.5.7
 
 - License: MIT
 ```
@@ -1361,7 +1390,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/css 1.3.3
+## @lezer/css 1.3.9
 
 - License: MIT
 ```
@@ -1419,7 +1448,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/highlight 1.2.3
+## @lezer/highlight 1.2.5
 
 - License: MIT
 ```
@@ -1477,7 +1506,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/java 1.1.3
+## @lezer/java 1.2.1
 
 - License: MIT
 ```
@@ -1506,7 +1535,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/javascript 1.5.4
+## @lezer/javascript 1.5.7
 
 - License: MIT
 ```
@@ -1564,7 +1593,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/lr 1.4.10
+## @lezer/lr 1.4.13
 
 - License: MIT
 ```
@@ -1593,7 +1622,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/markdown 1.6.4
+## @lezer/markdown 1.8.2
 
 - License: MIT
 ```
@@ -1622,7 +1651,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/php 1.0.5
+## @lezer/php 1.0.6
 
 - License: MIT
 ```
@@ -1651,7 +1680,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/python 1.1.19
+## @lezer/python 1.1.20
 
 - License: MIT
 ```
@@ -1680,7 +1709,7 @@ THE SOFTWARE.
 
 ---
 
-## @lezer/rust 1.0.2
+## @lezer/rust 1.0.3
 
 - License: MIT
 ```
@@ -1796,10 +1825,10 @@ THE SOFTWARE.
 
 ---
 
-## @marijn/find-cluster-break 1.0.2
+## @marijn/find-cluster-break 1.0.4
 
 - License: MIT
-- Homepage: https://github.com/marijnh/find-cluster-break#readme
+- Homepage: https://code.haverbeke.berlin/marijn/find-cluster-break
 ```
 MIT License
 
@@ -1826,7 +1855,7 @@ THE SOFTWARE.
 
 ---
 
-## @milkdown/components 7.21.2
+## @milkdown/components 7.23.1
 
 - License: MIT
 ```
@@ -1855,7 +1884,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/core 7.21.2
+## @milkdown/core 7.23.1
 
 - License: MIT
 ```
@@ -1884,7 +1913,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/crepe 7.21.2
+## @milkdown/crepe 7.23.1
 
 - License: MIT
 ```
@@ -1913,7 +1942,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/ctx 7.21.2
+## @milkdown/ctx 7.23.1
 
 - License: MIT
 ```
@@ -1942,7 +1971,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/exception 7.21.2
+## @milkdown/exception 7.23.1
 
 - License: MIT
 ```
@@ -1971,7 +2000,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/kit 7.21.2
+## @milkdown/kit 7.23.1
 
 - License: MIT
 ```
@@ -2000,7 +2029,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-block 7.21.2
+## @milkdown/plugin-block 7.23.1
 
 - License: MIT
 ```
@@ -2029,7 +2058,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-clipboard 7.21.2
+## @milkdown/plugin-clipboard 7.23.1
 
 - License: MIT
 ```
@@ -2058,7 +2087,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-cursor 7.21.2
+## @milkdown/plugin-cursor 7.23.1
 
 - License: MIT
 ```
@@ -2087,7 +2116,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-diff 7.21.2
+## @milkdown/plugin-diff 7.23.1
 
 - License: MIT
 ```
@@ -2116,7 +2145,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-history 7.21.2
+## @milkdown/plugin-history 7.23.1
 
 - License: MIT
 ```
@@ -2145,7 +2174,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-indent 7.21.2
+## @milkdown/plugin-indent 7.23.1
 
 - License: MIT
 ```
@@ -2174,7 +2203,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-listener 7.21.2
+## @milkdown/plugin-listener 7.23.1
 
 - License: MIT
 ```
@@ -2203,7 +2232,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-slash 7.21.2
+## @milkdown/plugin-slash 7.23.1
 
 - License: MIT
 ```
@@ -2232,7 +2261,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-streaming 7.21.2
+## @milkdown/plugin-streaming 7.23.1
 
 - License: MIT
 ```
@@ -2261,7 +2290,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-tooltip 7.21.2
+## @milkdown/plugin-tooltip 7.23.1
 
 - License: MIT
 ```
@@ -2290,7 +2319,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-trailing 7.21.2
+## @milkdown/plugin-trailing 7.23.1
 
 - License: MIT
 ```
@@ -2319,7 +2348,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/plugin-upload 7.21.2
+## @milkdown/plugin-upload 7.23.1
 
 - License: MIT
 ```
@@ -2348,7 +2377,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/preset-commonmark 7.21.2
+## @milkdown/preset-commonmark 7.23.1
 
 - License: MIT
 ```
@@ -2377,7 +2406,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/preset-gfm 7.21.2
+## @milkdown/preset-gfm 7.23.1
 
 - License: MIT
 ```
@@ -2406,7 +2435,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/prose 7.21.2
+## @milkdown/prose 7.23.1
 
 - License: MIT
 ```
@@ -2435,7 +2464,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/transformer 7.21.2
+## @milkdown/transformer 7.23.1
 
 - License: MIT
 ```
@@ -2464,7 +2493,7 @@ SOFTWARE.
 
 ---
 
-## @milkdown/utils 7.21.2
+## @milkdown/utils 7.23.1
 
 - License: MIT
 ```
@@ -2580,7 +2609,7 @@ SOFTWARE.
 
 ---
 
-## @ocavue/utils 1.6.0
+## @ocavue/utils 1.13.0
 
 - License: MIT
 - Homepage: https://github.com/ocavue/utils#readme
@@ -2610,7 +2639,7 @@ SOFTWARE.
 
 ---
 
-## @remix-run/router 1.23.3
+## @remix-run/router 1.23.4
 
 - License: MIT
 ```
@@ -2641,7 +2670,7 @@ SOFTWARE.
 
 ---
 
-## @tanstack/query-core 5.101.0
+## @tanstack/query-core 5.108.4
 
 - License: MIT
 - Homepage: https://tanstack.com/query
@@ -2671,7 +2700,7 @@ SOFTWARE.
 
 ---
 
-## @tanstack/react-query 5.101.0
+## @tanstack/react-query 5.108.4
 
 - License: MIT
 - Homepage: https://tanstack.com/query
@@ -2731,7 +2760,7 @@ MIT License
 
 ---
 
-## @types/hast 3.0.4
+## @types/hast 3.0.5
 
 - License: MIT
 - Homepage: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/hast
@@ -2791,7 +2820,7 @@ MIT License
 
 ---
 
-## @types/lodash 4.17.24
+## @types/lodash 4.17.28
 
 - License: MIT
 - Homepage: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/lodash
@@ -2911,7 +2940,7 @@ MIT License
 
 ---
 
-## @types/node 24.19.2
+## @types/node 24.19.4
 
 - License: MIT
 - Homepage: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
@@ -2971,7 +3000,7 @@ MIT License
 
 ---
 
-## @vue/compiler-core 3.5.35
+## @vue/compiler-core 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/compiler-core#readme
@@ -3001,7 +3030,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/compiler-dom 3.5.35
+## @vue/compiler-dom 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/compiler-dom#readme
@@ -3031,7 +3060,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/compiler-sfc 3.5.35
+## @vue/compiler-sfc 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/compiler-sfc#readme
@@ -3061,7 +3090,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/compiler-ssr 3.5.35
+## @vue/compiler-ssr 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/compiler-ssr#readme
@@ -3091,7 +3120,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/reactivity 3.5.35
+## @vue/reactivity 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/reactivity#readme
@@ -3121,7 +3150,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/runtime-core 3.5.35
+## @vue/runtime-core 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/runtime-core#readme
@@ -3151,7 +3180,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/runtime-dom 3.5.35
+## @vue/runtime-dom 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/runtime-dom#readme
@@ -3181,7 +3210,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/server-renderer 3.5.35
+## @vue/server-renderer 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/server-renderer#readme
@@ -3211,7 +3240,7 @@ THE SOFTWARE.
 
 ---
 
-## @vue/shared 3.5.35
+## @vue/shared 3.5.46
 
 - License: MIT
 - Homepage: https://github.com/vuejs/core/tree/main/packages/shared#readme
@@ -3441,7 +3470,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## better-sqlite3 13.0.3
+## better-sqlite3 13.2.0
 
 - License: MIT
 - Homepage: http://github.com/WiseLibs/better-sqlite3
@@ -3943,6 +3972,36 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
+## commander 15.1.0
+
+- License: MIT
+```
+(The MIT License)
+
+Copyright (c) 2011 TJ Holowaychuk <tj@vision-media.ca>
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+---
+
 ## conf 14.0.0
 
 - License: MIT
@@ -3960,10 +4019,10 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-## crelt 1.0.6
+## crelt 1.0.7
 
 - License: MIT
-- Homepage: https://github.com/marijnh/crelt#readme
+- Homepage: https://code.haverbeke.berlin/marijn/crelt
 ```
 Copyright (C) 2020 by Marijn Haverbeke <marijn@haverbeke.berlin>
 
@@ -3988,36 +4047,7 @@ THE SOFTWARE.
 
 ---
 
-## cssesc 3.0.0
-
-- License: MIT
-- Homepage: https://mths.be/cssesc
-```
-Copyright Mathias Bynens <https://mathiasbynens.be/>
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
-
----
-
-## csstype 3.2.3
+## csstype 3.2.4
 
 - License: MIT
 ```
@@ -4207,7 +4237,7 @@ limitations under the License.
 
 ---
 
-## dompurify 3.4.8
+## dompurify 3.5.0
 
 - License: (MPL-2.0 OR Apache-2.0)
 - Homepage: https://github.com/cure53/DOMPurify
@@ -4434,7 +4464,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-## electron 44.9.3
+## electron 44.11.6
 
 - License: MIT
 ```
@@ -4667,7 +4697,7 @@ SOFTWARE.
 
 ---
 
-## fast-uri 3.1.2
+## fast-uri 3.1.9
 
 - License: BSD-3-Clause
 - Homepage: https://github.com/fastify/fast-uri
@@ -4706,7 +4736,7 @@ The complete list of contributors can be found at:
 
 ---
 
-## fastq 1.20.1
+## fastq 1.20.3
 
 - License: ISC
 - Homepage: https://github.com/mcollina/fastq#readme
@@ -4848,25 +4878,65 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ---
 
-## graceful-fs 4.2.11
+## graceful-fs 4.2.12
 
-- License: ISC
+- License: BlueOak-1.0.0
 ```
-The ISC License
+# Blue Oak Model License
 
-Copyright (c) 2011-2022 Isaac Z. Schlueter, Ben Noordhuis, and Contributors
+Version 1.0.0
 
-Permission to use, copy, modify, and/or distribute this software for any
-purpose with or without fee is hereby granted, provided that the above
-copyright notice and this permission notice appear in all copies.
+## Purpose
 
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
-WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
-ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
-WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
-ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
-IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules.  The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice.  If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+***As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim.***
 ```
 
 ---
@@ -4918,7 +4988,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-## is-core-module 2.16.2
+## is-core-module 2.18.0
 
 - License: MIT
 - Homepage: https://github.com/inspect-js/is-core-module
@@ -5238,7 +5308,7 @@ SOFTWARE.
 
 ---
 
-## katex 0.17.0
+## katex 0.19.1
 
 - License: MIT
 - Homepage: https://katex.org
@@ -5268,7 +5338,7 @@ SOFTWARE.
 
 ---
 
-## lilconfig 3.1.3
+## lilconfig 3.1.5
 
 - License: MIT
 ```
@@ -5482,7 +5552,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-## markdown-table 3.0.4
+## markdown-table 3.1.0
 
 - License: MIT
 ```
@@ -5595,7 +5665,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-find-and-replace 3.0.2
+## mdast-util-find-and-replace 3.0.5
 
 - License: MIT
 ```
@@ -5625,7 +5695,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-from-markdown 2.0.3
+## mdast-util-from-markdown 2.1.0
 
 - License: MIT
 ```
@@ -5685,13 +5755,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-gfm-autolink-literal 2.0.1
+## mdast-util-gfm-autolink-literal 2.1.2
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -5745,13 +5815,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-gfm-strikethrough 2.0.0
+## mdast-util-gfm-strikethrough 2.0.1
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -5775,13 +5845,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-gfm-table 2.0.0
+## mdast-util-gfm-table 2.0.1
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -5805,13 +5875,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-gfm-task-list-item 2.0.0
+## mdast-util-gfm-task-list-item 2.0.1
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -5896,7 +5966,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## mdast-util-to-markdown 2.1.2
+## mdast-util-to-markdown 2.2.5
 
 - License: MIT
 ```
@@ -5986,7 +6056,7 @@ SOFTWARE.
 
 ---
 
-## micromark 4.0.2
+## micromark 4.0.3
 
 - License: MIT
 ```
@@ -6016,7 +6086,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## micromark-core-commonmark 2.0.3
+## micromark-core-commonmark 2.0.4
 
 - License: MIT
 ```
@@ -6166,7 +6236,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## micromark-extension-gfm-table 2.1.1
+## micromark-extension-gfm-table 2.1.2
 
 - License: MIT
 ```
@@ -6346,7 +6416,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## micromark-factory-space 2.0.1
+## micromark-factory-space 2.1.0
 
 - License: MIT
 ```
@@ -6616,6 +6686,36 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
+## micromark-util-edit-map 1.0.0
+
+- License: MIT
+```
+(The MIT License)
+
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+---
+
 ## micromark-util-encode 2.0.1
 
 - License: MIT
@@ -6826,7 +6926,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## micromark-util-types 2.0.2
+## micromark-util-types 2.0.3
 
 - License: MIT
 ```
@@ -6961,7 +7061,7 @@ THE SOFTWARE.
 
 ---
 
-## nanoid 3.3.12
+## nanoid 3.3.20
 
 - License: MIT
 ```
@@ -6989,7 +7089,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## nanoid 5.1.11
+## nanoid 6.0.2
 
 - License: MIT
 ```
@@ -7235,7 +7335,7 @@ THE SOFTWARE.
 
 ---
 
-## picomatch 4.0.4
+## picomatch 4.0.7
 
 - License: MIT
 - Homepage: https://github.com/micromatch/picomatch
@@ -7243,35 +7343,6 @@ THE SOFTWARE.
 The MIT License (MIT)
 
 Copyright (c) 2017-present, Jon Schlinkert.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-```
-
----
-
-## pify 2.3.0
-
-- License: MIT
-```
-The MIT License (MIT)
-
-Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -7324,7 +7395,7 @@ SOFTWARE.
 
 ---
 
-## postcss 8.5.15
+## postcss 8.5.34
 
 - License: MIT
 - Homepage: https://postcss.org/
@@ -7465,7 +7536,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## postcss-selector-parser 6.1.2
+## postcss-selector-parser 6.1.6
 
 - License: MIT
 - Homepage: https://github.com/postcss/postcss-selector-parser
@@ -7557,7 +7628,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## prosemirror-changeset 2.4.1
+## prosemirror-changeset 2.4.6
 
 - License: MIT
 ```
@@ -7584,7 +7655,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-commands 1.7.1
+## prosemirror-commands 1.7.2
 
 - License: MIT
 ```
@@ -7611,7 +7682,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-drop-indicator 0.1.3
+## prosemirror-drop-indicator 0.1.4
 
 - License: MIT
 - Homepage: https://github.com/prosekit/prosemirror-drop-indicator#readme
@@ -7641,7 +7712,7 @@ SOFTWARE.
 
 ---
 
-## prosemirror-dropcursor 1.8.2
+## prosemirror-dropcursor 1.8.4
 
 - License: MIT
 ```
@@ -7695,7 +7766,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-history 1.5.0
+## prosemirror-history 1.5.2
 
 - License: MIT
 ```
@@ -7722,7 +7793,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-inputrules 1.5.1
+## prosemirror-inputrules 1.7.0
 
 - License: MIT
 ```
@@ -7776,7 +7847,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-model 1.25.7
+## prosemirror-model 1.25.13
 
 - License: MIT
 ```
@@ -7833,7 +7904,7 @@ SOFTWARE.
 
 ---
 
-## prosemirror-schema-list 1.5.1
+## prosemirror-schema-list 1.6.1
 
 - License: MIT
 ```
@@ -7914,7 +7985,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-transform 1.12.0
+## prosemirror-transform 1.12.7
 
 - License: MIT
 ```
@@ -7941,7 +8012,7 @@ THE SOFTWARE.
 
 ---
 
-## prosemirror-view 1.41.8
+## prosemirror-view 1.44.0
 
 - License: MIT
 ```
@@ -8087,7 +8158,7 @@ SOFTWARE.
 
 ---
 
-## react-router 6.30.4
+## react-router 6.30.6
 
 - License: MIT
 ```
@@ -8118,7 +8189,7 @@ SOFTWARE.
 
 ---
 
-## react-router-dom 6.30.4
+## react-router-dom 6.30.6
 
 - License: MIT
 ```
@@ -8149,14 +8220,14 @@ SOFTWARE.
 
 ---
 
-## read-cache 1.0.0
+## read-cache 1.0.2
 
 - License: MIT
 - Homepage: https://github.com/TrySound/read-cache#readme
 ```
 The MIT License (MIT)
 
-Copyright 2016 Bogdan Chadkin <trysound@yandex.ru>
+Copyright 2016 Bogdan Chadkin <opensource@trysound.io>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
@@ -8394,7 +8465,7 @@ THE SOFTWARE.
 
 ---
 
-## resolve 1.22.12
+## resolve 1.22.14
 
 - License: MIT
 ```
@@ -8539,7 +8610,7 @@ SOFTWARE.
 
 ---
 
-## semver 7.8.2
+## semver 7.8.6
 
 - License: ISC
 ```
@@ -8562,7 +8633,7 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ---
 
-## source-map-js 1.2.1
+## source-map-js 1.2.4
 
 - License: BSD-3-Clause
 - Homepage: https://github.com/7rulnik/source-map-js
@@ -8656,9 +8727,10 @@ DEALINGS IN THE SOFTWARE.
 
 ---
 
-## style-mod 4.1.3
+## style-mod 4.1.5
 
 - License: MIT
+- Homepage: https://code.haverbeke.berlin/marijn/style-mod
 ```
 Copyright (C) 2018 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 
@@ -8952,7 +9024,7 @@ SOFTWARE.
 
 ---
 
-## tailwind-merge 2.6.1
+## tailwind-merge 2.6.2
 
 - License: MIT
 - Homepage: https://github.com/dcastil/tailwind-merge
@@ -9526,7 +9598,7 @@ express Statement of Purpose.
 
 ---
 
-## uint8array-extras 1.5.0
+## uint8array-extras 1.6.0
 
 - License: MIT
 ```
@@ -9693,13 +9765,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## unist-util-visit 5.1.0
+## unist-util-visit 5.2.0
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -9723,13 +9795,13 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## unist-util-visit-parents 6.0.2
+## unist-util-visit-parents 6.1.0
 
 - License: MIT
 ```
 (The MIT License)
 
-Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+Copyright (c) Titus Wormer <tituswormer@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -9815,7 +9887,7 @@ THE SOFTWARE.
 
 ---
 
-## vfile-message 4.0.3
+## vfile-message 4.0.4
 
 - License: MIT
 ```
@@ -9845,7 +9917,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## vue 3.5.35
+## vue 3.5.46
 
 - License: MIT
 - Homepage: https://vuejs.org/

@@ -1,0 +1,43 @@
+# LP（https://rapore.app/）を作り直す。
+#
+# なぜ要るか:
+#   LP（private リポジトリ kiricab/rapore-site）は、版番号・ドキュメント・スクリーンショットを
+#   ビルド時にこの公開リポジトリから取る。作り直さない限り、新しい版を出しても LP は古いまま。
+#   そこで Release を公開したら、Cloudflare（Workers Builds）の Deploy Hook を叩いて作り直させる。
+#
+# いつ動くか:
+#   - Release を公開したとき（docs/release.md step 11 の `gh release create`）
+#   - 手で起動したとき（`gh workflow run rebuild-site.yml -R kiricab/rapore-releases`）。
+#     Release を伴わないドキュメントの修正を LP に出したいとき用
+#   push では動かさない。step 9 の push の時点では新しいタグがまだ無く、
+#   ドキュメントだけ新しい版・版番号とダウンロードは古い版、という LP が step 11 まで出てしまうため。
+#
+# シークレット CF_DEPLOY_HOOK_URL: Cloudflare の Worker（rapore-site）→ Settings → Builds → Deploy Hooks で作った URL。
+#   知っていれば誰でもビルドを起こせるので、ここ以外に書かない（漏れたら Cloudflare で消して作り直す）。
+#   pull_request では動かさないので、他人の PR からシークレットが読まれることはない。
+#
+# 原本は rapore（private）の release-repo/.github/workflows/。公開リポジトリ側で直接編集しない。
+name: Rebuild the landing page
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger the Cloudflare deploy hook
+        env:
+          HOOK_URL: ${{ secrets.CF_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK_URL" ]; then
+            echo "::error::シークレット CF_DEPLOY_HOOK_URL が無い（rapore の docs/release.md §2.2）"
+            exit 1
+          fi
+          curl --fail --silent --show-error --max-time 30 -X POST "$HOOK_URL" -o /dev/null
+          echo "LP の作り直しを Cloudflare に依頼した。結果は Cloudflare の rapore-site の Deployments で見る"

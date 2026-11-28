@@ -30,7 +30,7 @@ Get the latest build from **[Releases](../../releases/latest)**.
 - **Find past sessions fast** — a per-person timeline plus keyword search across everyone (notes, topics, tags), narrowed by person, tag, or date range
 - **Today’s read** — record how someone seemed to you on a seven-level scale after each 1-on-1, and see the trend per person (it is your impression, not a performance rating)
 - **Member photos** — give each person a photo so the list is easier to scan (images are stored on your machine too)
-- **Member dashboard** — four profile fields (values & motivation / career direction & goals / strengths, working & communication style / personal context) shown next to the history
+- **Member dashboard** — four profile fields (values & motivation / career direction & goals / strengths, working & communication style / personal context) shown next to the history, plus the topics that keep coming up with that person (worked out on your machine)
 - **Stored locally** — SQLite on your machine. The exact path is shown in Settings. Nothing is transmitted. **Before an update changes how records are stored, the app saves a full copy first** (the three most recent are kept)
 - **English and Japanese** — follows your OS locale by default, switchable in Settings
 - **AI access (optional, off by default)** — let the AI you already use (Claude Desktop, Claude Code, Cursor, Codex CLI, and so on) add and read your 1-on-1 records. Copy the snippet from Settings and paste it into your AI client. **Whatever your AI reads goes to that AI's provider** (see [INSTALL.md](./INSTALL.md) / [PRIVACY.md](./PRIVACY.md))
