@@ -13,7 +13,7 @@ Only changes that are visible to you are listed here.
 - As before, everything is worked out on your computer. Nothing is sent anywhere.
 - After you open rapore, the first person card you view may take a moment longer to show its topics.
 
-**The download is about 20 MB larger**, because it now includes the dictionary used to tell nouns apart.
+**The download is about 15 MB larger**, because it now includes the dictionary used to tell nouns apart.
 
 Everything you have recorded carries over untouched.
 
