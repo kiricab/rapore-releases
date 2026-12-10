@@ -8,6 +8,8 @@ Keep a per-report history of your 1-on-1s and see who each person actually is �
 
 > The 1-on-1 notebook you can start on your own today, that keeps your reports' information off the internet.
 
+**Website: [rapore.app](https://rapore.app/en/)** — features, screenshots and FAQ.
+
 ![Member dashboard](./docs/images/en/02-dashboard.png)
 
 *Member dashboard — who they are on the left, your 1-on-1 history on the right.*

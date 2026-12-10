@@ -4,6 +4,30 @@
 
 Only changes that are visible to you are listed here.
 
+## v0.9.0
+
+**"Recurring topics" now lists the things you talked about, not the verbs and adjectives around them.** Until now, any word written often could show up as a topic, including words like "improve" or "tired" and, in Japanese notes, fragments of verbs and adjectives such as "考え" or "忙しい". rapore now checks each word's part of speech and keeps the nouns, so the list reads as what you discussed with that person.
+
+- In Japanese, nouns such as "相談" (consultation), "引き継ぎ" (handover), and "働き方" (way of working) are kept, and verbs and adjectives are left out.
+- In English, words that are clearly verbs, adjectives, or adverbs are left out. A singular and its plural (such as "review" and "reviews") are counted as one topic when both appear in your notes.
+- As before, everything is worked out on your computer. Nothing is sent anywhere.
+- After you open rapore, the first person card you view may take a moment longer to show its topics.
+
+**The download is about 20 MB larger**, because it now includes the dictionary used to tell nouns apart.
+
+Everything you have recorded carries over untouched.
+
+Known limitations
+
+- **macOS 13 Ventura or later is required** (as of v0.6.0).
+- **The Windows version is not code-signed yet**, so Windows shows a warning the first time you open it. See [INSTALL.md](./INSTALL.md).
+- macOS support is Apple Silicon (M1 and later) only.
+- **AI access has not yet been verified on a real Windows machine.** If it does not work for you, please let us know in [Issues](../../issues).
+- In English, recurring topics are counted word by word, so a phrase such as "design reviews" shows up as "design" and "reviews".
+- Recurring topics leave out the person's name as it is registered in rapore, but not nicknames or other ways of writing it.
+- Telling a noun from a verb is not always possible from the words alone, so an occasional verb may still appear, or a noun may be missed.
+- In Japanese, words written only in hiragana (such as "やりがい") are not shown as topics.
+
 ## v0.8.1
 
 **Fixed the person's own name showing up in "Recurring topics".** rapore already left the name out, but only when it appeared on its own. When the name was written together with a title, as in "山田課長" (Section Chief Yamada), or when only part of a name was used, it could still appear as a topic. The name is now left out in these cases too, and the rest of the phrase (such as "課長") is still counted.
